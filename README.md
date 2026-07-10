@@ -1,4 +1,4 @@
-# 500+ AI Agent Projects & Use Cases
+# AI Agent Projects & Use Cases
 
 <div align="center">
 
